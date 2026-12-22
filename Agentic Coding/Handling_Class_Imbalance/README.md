@@ -6,15 +6,13 @@ This project revisits a previous freelance SMOTE / imbalanced classification wor
 
 ## Repository Contents
 
-* **`inputs/`**
-  * `EXPORT_DATASET.csv` — Synthetic customer dataset ($n = 8,000$, 105 positive responses).
-  * `Q3_Retention_Campaign_Thread_and_Notes.docx` — Stakeholder handoff thread, budget constraints, and baseline (`v0.3`) details.
-* **`deliverables/`** (or root)
-  * `Q3_Retention_Recommendation_Memo.pdf` — Executive memo covering the baseline audit, leak-free validation, Q3 campaign economics within the top-10% budget cap, and behavioral drivers for the Lifecycle Marketing creative brief.
-  * `Q3_Retention_Model_Evaluation.xlsx` — Supporting evaluation workbook with three tabs:
-    * `Model Comparison` (leaked v0.3 baseline vs. random baseline vs. leak-free 5-fold stratified CV models)
-    * `Decile Lift & Economics` (10-decile lift table on 8,000 out-of-fold predictions + full-CRM projection for $N = 43,933$)
-    * `Behavioral Drivers` (top 12 features with standardized coefficients, odds ratios, responder vs. non-responder means, and creative brief implications)
+* `EXPORT_DATASET.csv` — Synthetic customer dataset ($n = 8,000$, 105 positive responses).
+* `Q3_Retention_Campaign_Thread_and_Notes.docx` — Stakeholder handoff thread, budget constraints, and baseline (`v0.3`) details.
+* `Q3_Retention_Recommendation_Memo.pdf` — Executive memo covering the baseline audit, leak-free validation, Q3 campaign economics within the top-10% budget cap, and behavioral drivers for the Lifecycle Marketing creative brief.
+* `Q3_Retention_Model_Evaluation.xlsx` — Supporting evaluation workbook with three tabs:
+  * `Model Comparison` (leaked v0.3 baseline vs. random baseline vs. leak-free 5-fold stratified CV models)
+  * `Decile Lift & Economics` (10-decile lift table on 8,000 out-of-fold predictions + full-CRM projection for $N = 43,933$)
+  * `Behavioral Drivers` (top 12 features with standardized coefficients, odds ratios, responder vs. non-responder means, and creative brief implications)
 
 *(Note: Internal harness directories like `services/` and raw duplicated zip outputs were omitted to keep this repository clean.)*
 
@@ -55,6 +53,10 @@ This project revisits a previous freelance SMOTE / imbalanced classification wor
 * **Purchase/activity recency:** `RECENCY_DAYS`
 
 ---
+
+## Agentic Evaluation Result
+The generated deliverables were audited by a grading agent across 5 criteria (leak-free CV & untouched validation folds, imbalance-aware metrics, classification-appropriate feature selection, behavioral driver synthesis, and budget/decile economics) and scored **5 / 5 PASS**.
+```[cite: 7]
 
 ## Agentic Evaluation Result
 The generated deliverables were audited by a grading agent across 5 criteria (leak-free CV & untouched validation folds, imbalance-aware metrics, classification-appropriate feature selection, behavioral driver synthesis, and budget/decile economics) and scored **5 / 5 PASS**.
