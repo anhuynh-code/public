@@ -129,8 +129,8 @@
     },
     {
       "parameters": {
-        "fromEmail": "anhuynh1996@yahoo.com",
-        "toEmail": "anhuynh1996@yahoo.com",
+        "fromEmail": "your_email@example.com",
+        "toEmail": "your_email@example.com",
         "subject": "Glassdoor Job Report",
         "text": "Attached is the latest cleaned Glassdoor dataset with title normalization and skill flags (Python, SQL, Tableau, etc).",
         "options": {
@@ -148,7 +148,7 @@
       "webhookId": "99639758-7e59-4e59-97fe-9a24f51bcb01",
       "credentials": {
         "smtp": {
-          "id": "Hx1YcyfvT0QfDVBK",
+          "id": "REPLACE_WITH_YOUR_CREDENTIAL_ID",
           "name": "SMTP account"
         }
       }
